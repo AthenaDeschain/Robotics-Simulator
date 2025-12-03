@@ -1,0 +1,5 @@
+{
+  "name": "RoboArchitect AI",
+  "description": "A comprehensive robotic engineering design simulator. Build robot schematics, simulate component interactions, analyzing feasibility with AI, and generate control firmware.",
+  "requestFramePermissions": []
+}
